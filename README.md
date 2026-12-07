@@ -12,7 +12,8 @@
 <p align="center">
   <a href="#run-it"><b>Run it</b></a> &nbsp;·&nbsp;
   <a href="#commands"><b>Commands</b></a> &nbsp;·&nbsp;
-  <a href="#tests"><b>Tests</b></a>
+  <a href="#tests"><b>Tests</b></a> &nbsp;·&nbsp;
+  <a href="LICENSE"><b>MIT licence</b></a>
 </p>
 
 <p align="center">
@@ -78,6 +79,10 @@ python -m unittest test_chatbot -v
 | `config.json` | Restaurant name, hours and tables |
 | `reservations.json` | The reservation data, created on first run |
 | `test_chatbot.py` | The unit tests |
+
+### Licence
+
+MIT, see [LICENSE](LICENSE).
 
 ---
 
